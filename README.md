@@ -22,7 +22,7 @@ lways online Hey!! Nominate Someone!! or Yourself !!
 
 
 
-[@1SPOKEISHERE](https://github.com/1SPOKEISHERE) : is Biggest Fan of Spokeishere
+[@1SPOKEISHERE](https://github.com/1fishbucket) : is Biggest Fan of Spokeishere
 
 [](https://github.com/) 
 
@@ -120,13 +120,13 @@ lways online Hey!! Nominate Someone!! or Yourself !!
 
 [@curs1v3](https://github.com/Curs1v3) : is Biggest Fan of Fell Sans (Underfall AU)
 
-[cuddling-encouraged-heavily-dnc](https://github.com/Cuddling-Encouraged-heavily-Dnc): is Biggest Fan of Jx1dx1
+[@cuddling-encouraged-heavily-dnc](https://github.com/Cuddling-Encouraged-heavily-Dnc): is Biggest Fan of Jx1dx1
+
+[@chromisawakening](https://github.com/chromisawakening) : is Biggest Fan of Chrom (Fire Emblem)
+
+[@cinnamonswirlhaze](https://github.com/CinnamonSwirlHaze) : is Biggest Fan of Bee (Bee and PuppyCat)
 
 [](https://github.com/) 
-
-[](https://github.com/) 
-
-[](https://github.com/)  
 
 [](https://github.com/)  
 
@@ -240,7 +240,7 @@ lways online Hey!! Nominate Someone!! or Yourself !!
 
 [@kiwiconiccc](https://github.com/kiwiconiccc) : is Biggest Fan of Saiki Kusuo
 
-[](https://github.com/) 
+[@kaangeI](https://github.com/kaangeI) : is Biggest Fan of Nagito Komaedas (Danganronpa)
 
 [](https://github.com/) 
 
@@ -254,7 +254,7 @@ lways online Hey!! Nominate Someone!! or Yourself !!
 
 [@loveyoutotheend](https://github.com/loveyoutotheend) : is Biggest Fan of Don Sonellino 
 
-[](https://github.com/) 
+[@literallyharkness](https://github.com/literallyharkness) : is Biggest Fan of Agatha Harkness (Marvel)
 
 [](https://github.com/) 
 
@@ -350,6 +350,30 @@ lways online Hey!! Nominate Someone!! or Yourself !!
 
 [@putmetorestimnotyourstosave](https://github.com/putmetorestimnotyourstosave) : is Biggest Fan of Bryan Hodukavich (Resident Evil)
 
+[@peskymailman](https://github.com/PESKYMAILMAN) : is Biggest Fan of Spamton (Deltarune)
+
+[](https://github.com/) 
+
+[](https://github.com/) 
+
+[](https://github.com/) 
+
+[](https://github.com/)  
+
+[](https://github.com/)  
+
+[@romerlca](https://github.com/ROMERlCA) : is Biggest Fan of Alfred F. Jones/America (Hetelia)
+
+[@rocketphighting404](https://github.com/rocketphighting404) : is Biggest Fan of Eggchan
+
+[](https://github.com/) 
+
+[](https://github.com/) 
+
+[](https://github.com/) 
+
+[](https://github.com/)  
+
 [](https://github.com/)  
 
 [@S9okeishere](https://github.com/S9okeishere) : is Biggest Fan of NULL Commander 
@@ -366,9 +390,9 @@ lways online Hey!! Nominate Someone!! or Yourself !!
 
 [@spawnel](https://github.com/spawnel) : is Biggest Fan of Mugm_
 
-[](https://github.com/) 
+[@solomonsassistant](https://github.com/solomonsassistant) : is Biggest Fan of Solomon (ObeyMe!)
 
-[](https://github.com/) 
+[](https://github.com/Shellpilled) 
 
 [](https://github.com/)  
 
@@ -418,6 +442,18 @@ lways online Hey!! Nominate Someone!! or Yourself !!
 
 [](https://github.com/) 
 
+[](https://github.com/) 
+
+[](https://github.com/) 
+
+[](https://github.com/) 
+
+[](https://github.com/)  
+
+[](https://github.com/)  
+
+[@yukiluvsxoxo](https://github.com/Yukiluvsxoxo) : is Biggest Fan of Shelly Fossilian 
+
 [@yubelsrevenge](https://github.com/yubelsrevenge) : is Biggest Fan of Judai Yuki Yugioh gx
 
 [@yurinpd](https://github.com/yurinpd) : is Biggest Fan of Sancho (Limbus Company)
@@ -428,3 +464,14 @@ lways online Hey!! Nominate Someone!! or Yourself !!
 
 [](https://github.com/)  
 
+[](https://github.com/) 
+
+[](https://github.com/) 
+
+[](https://github.com/) 
+
+[](https://github.com/) 
+
+[](https://github.com/)  
+
+[](https://github.com/)  
