@@ -1,4 +1,4 @@
-lways online Hey!! Nominate Someone!! or Yourself !!
+lm always online Hey!! Nominate Someone!! or Yourself !! I will just late add you! I'm mostly tired...
 
 <img width="400" src="https://github.com/pt-hall-of-fans/pt-hall-of-fans/blob/c4e52b3bbe1291e1af2b361c2baa3b1eea491d07/Untitled128_20261116233219.png" alt="Welcome" align="center" width="300"/></p>
 
