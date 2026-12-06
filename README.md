@@ -1,4 +1,4 @@
-lm always online Hey!! Nominate Someone!! or Yourself !! I will just late add you! I'm mostly tired...
+lm always online Hey!! Nominate Someone!! or Yourself !! I will just late add you! I'm mostly tired \ busy ... I'm sorry,, BUT IM NOT QUITING THIS ACCOUNTT OKK
 
 <img width="400" src="https://github.com/pt-hall-of-fans/pt-hall-of-fans/blob/c4e52b3bbe1291e1af2b361c2baa3b1eea491d07/Untitled128_20261116233219.png" alt="Welcome" align="center" width="300"/></p>
 
@@ -66,9 +66,9 @@ lm always online Hey!! Nominate Someone!! or Yourself !! I will just late add yo
 
 [@ann1hilation](https://github.com/ann1hilation) : is Biggest Fan of Tyler Durden (Fight Club)
 
-[](https://github.com/) 
+[@aave-aarnivalkea](https://github.com/aave-aarnivalkea) : is Biggest Fan of Flins (Genshin Impact)
 
-[](https://github.com/) 
+[@a-regect](https://github.com/A-ReGect) : is Biggest Fan of Travis Rapid (Tmirb)
 
 [](https://github.com/) 
 
@@ -126,7 +126,31 @@ lm always online Hey!! Nominate Someone!! or Yourself !! I will just late add yo
 
 [@cinnamonswirlhaze](https://github.com/CinnamonSwirlHaze) : is Biggest Fan of Bee (Bee and PuppyCat)
 
+[@chancedonsonnellino](https://github.com/CHANCEDONSONNELLINO) : is Biggest Fan of Scythe (Phighting!)
+
+[@corruptedscall](https://github.com/corruptedscall) : is Biggest Fan of Father Overseer (Phighting!)
+
+[@chIoroform](https://github.com/chIoroform) : is Biggest Fan of Doctor Strange (Marvel)
+
 [](https://github.com/) 
+
+[](https://github.com/) 
+
+[](https://github.com/) 
+
+[](https://github.com/)  
+
+[](https://github.com/)  
+
+[](https://github.com/) 
+
+[](https://github.com/) 
+
+[](https://github.com/) 
+
+[](https://github.com/) 
+
+[](https://github.com/)  
 
 [](https://github.com/)  
 
@@ -142,7 +166,7 @@ lm always online Hey!! Nominate Someone!! or Yourself !! I will just late add yo
 
 [](https://github.com/) 
 
-[](https://github.com/) 
+[@evanescentDreamer](https://github.com/EvanescentDreamer) : is Biggest Fan of Aurthur Lester  (Malevolent Podcast)
 
 [](https://github.com/)  
 
@@ -188,7 +212,7 @@ lm always online Hey!! Nominate Someone!! or Yourself !! I will just late add yo
 
 [@hey1tzatlas](https://github.com/Hey1tzAtlas) : is Biggest Fan of Time Shadow Cookie (Cookie Run Kingdom)
 
-[](https://github.com/)  
+[@hauntwick](https://github.com/hauntwick) : is Biggest Fan of Soulvester (Dandys World) 
 
 [@ihatevines](https://github.com/ihatevines) : is Biggest Fan of IU
 
@@ -200,7 +224,7 @@ lm always online Hey!! Nominate Someone!! or Yourself !! I will just late add yo
 
 [@infextion](https://github.com/infextion) : is Biggest Fan of Chris Redfield (Resident Evil )
 
-[](https://github.com/) 
+[@illrotinthesnow](https://github.com/illrotinthesnow) : is Biggest Fan of Sprout Seedly (Dandys World)
 
 [](https://github.com/) 
 
@@ -242,7 +266,7 @@ lm always online Hey!! Nominate Someone!! or Yourself !! I will just late add yo
 
 [@kaangeI](https://github.com/kaangeI) : is Biggest Fan of Nagito Komaedas (Danganronpa)
 
-[](https://github.com/) 
+[@knightlystance](https://github.com/Knightlystance) : Archangel Gabriel (Tmc)
 
 [](https://github.com/) 
 
@@ -256,7 +280,7 @@ lm always online Hey!! Nominate Someone!! or Yourself !! I will just late add yo
 
 [@literallyharkness](https://github.com/literallyharkness) : is Biggest Fan of Agatha Harkness (Marvel)
 
-[](https://github.com/) 
+[@lawrle](https://github.com/LAWRlE) : is Biggest Fan of Lawrie (BrawlStars)
 
 [](https://github.com/) 
 
@@ -302,7 +326,7 @@ lm always online Hey!! Nominate Someone!! or Yourself !! I will just late add yo
 
 [@m4rkus101](https://github.com/M4rkus101) : is Biggest Fan of Rochas313
 
-[](https://github.com/) 
+[@mortisfication](https://github.com/mortisfication) : is Biggest Fan of Albert Wesker (Resident Evil)
 
 [](https://github.com/) 
 
@@ -352,7 +376,7 @@ lm always online Hey!! Nominate Someone!! or Yourself !! I will just late add yo
 
 [@peskymailman](https://github.com/PESKYMAILMAN) : is Biggest Fan of Spamton (Deltarune)
 
-[](https://github.com/) 
+[@p1nkpo1son](https://github.com/P1NKPO1SON) : is Biggest Fan of Vinsmoke Reiju 
 
 [](https://github.com/) 
 
@@ -366,7 +390,7 @@ lm always online Hey!! Nominate Someone!! or Yourself !! I will just late add yo
 
 [@rocketphighting404](https://github.com/rocketphighting404) : is Biggest Fan of Eggchan
 
-[](https://github.com/) 
+[@ringodemon](https://github.com/ringodemon) : is Biggest Fan of Dante (Devil May Cry 3)
 
 [](https://github.com/) 
 
@@ -392,11 +416,23 @@ lm always online Hey!! Nominate Someone!! or Yourself !! I will just late add yo
 
 [@solomonsassistant](https://github.com/solomonsassistant) : is Biggest Fan of Solomon (ObeyMe!)
 
-[](https://github.com/Shellpilled) 
+[@saccharamor](https://github.com/Saccharamor) : is Biggest Fan of Damien Thron (South Park)
+
+[@soul-cest](https://github.com/SOUL-CEST) : is Biggest Fan of Gourdy Holloway (Dandys World) 
+
+[@skepsuu](https://github.com/skepsuu) : is Biggest Fan of Eridan Ampora (Homestuck)
+
+[@sanaewq](https://github.com/sanaewq) : is Biggest Fan of Yeon Sieun (Weak hero class)
+
+[@s0larsicle](https://github.com/S0larSicle) : is Biggest Fan of Facty (Fact Attack Adventure) 
+
+[@simonzky](https://github.com/SIMONZKY) : is Biggest Fan of Dr.Xeno (Dr.Stone)
+
+[@starjellyyy](https://github.com/starjellyyy) : is Biggest Fan of Dandicus Dancifer (Dandys World)
 
 [](https://github.com/)  
 
-[@skepsuu](https://github.com/skepsuu) : is Biggest Fan of Eridan Ampora (Homestuck)
+[](https://github.com/)  
 
 [@twottimey](https://github.com/twottimey) : is Biggest Fan of Two time 
 
@@ -440,7 +476,7 @@ lm always online Hey!! Nominate Someone!! or Yourself !! I will just late add yo
 
 [@xreqy-qrays](https://github.com/Xreqy-qrays) : is Biggest Fan of THE DARK LORD (Ava/Avm)
 
-[](https://github.com/) 
+[@xxleoloserxx](https://github.com/xxleoloserxx) : is Biggest Fan of Barbara (Genshin Impact )
 
 [](https://github.com/) 
 
