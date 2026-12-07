@@ -498,7 +498,7 @@ lm always online Hey!! Nominate Someone!! or Yourself !! I will just late add yo
 
 [@z4warud0](https://github.com/Z4WARUD0) : is Biggest Fan of Josuke Higashikata (Jjba part4)
 
-[zombdisaster](https://github.com/zombdisaster) : is Biggest Fan of Tim Wright (Marble Hornets)
+[@zombdisaster](https://github.com/zombdisaster) : is Biggest Fan of Tim Wright (Marble Hornets)
 
 [](https://github.com/) 
 
