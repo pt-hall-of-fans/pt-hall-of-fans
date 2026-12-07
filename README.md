@@ -90,9 +90,9 @@ lm always online Hey!! Nominate Someone!! or Yourself !! I will just late add yo
 
 [@bloodybeautiful](https://github.com/Bloodybeautiful) : is Biggest Fan of Truman Burbank (The Truman Show)
 
-[](https://github.com/) 
+[@bbannysuperman](https://github.com/bannysuperman) : is Biggest Fan of Superman (Dc)
 
-[](https://github.com/) 
+[@badtimeswithscar](https://github.com/BadTimesWithScar) : is Biggest Fan of Goodtimeswithscar (Mcyt)
 
 [](https://github.com/) 
 
@@ -198,7 +198,7 @@ lm always online Hey!! Nominate Someone!! or Yourself !! I will just late add yo
 
 [@gatita-here](https://github.com/Gatita-here) : is Biggest Fan of GroxMc
 
-[](https://github.com/) 
+[@god-of-stories](https://github.com/god-of-stories) : is Biggest Fan of Loki Laufeyson
 
 [](https://github.com/) 
 
@@ -452,9 +452,9 @@ lm always online Hey!! Nominate Someone!! or Yourself !! I will just late add yo
 
 [@ultronirl](https://github.com/ultronirl) : is Biggest Fan of Ultron
 
-[](https://github.com/)  
+[@texascrows](https://github.com/texascrows) : is Biggest Fan of Doc Scratch
 
-[](https://github.com/)  
+[@v0xtekz](https://github.com/v0xtekz) : is Biggest Fan of Vox (Hazbin Hotel)
 
 [@vilicaleb](https://github.com/vilicaleb) : is Biggest Fan of Caleb244
 
@@ -498,7 +498,7 @@ lm always online Hey!! Nominate Someone!! or Yourself !! I will just late add yo
 
 [@z4warud0](https://github.com/Z4WARUD0) : is Biggest Fan of Josuke Higashikata (Jjba part4)
 
-[](https://github.com/)  
+[zombdisaster](https://github.com/zombdisaster) : is Biggest Fan of Tim Wright (Marble Hornets)
 
 [](https://github.com/) 
 
