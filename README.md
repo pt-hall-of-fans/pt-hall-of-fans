@@ -1,4 +1,6 @@
-lm always online Hey!! Nominate Someone!! or Yourself !! I will just late add you! I'm mostly tired \ busy ... I'm sorry,, BUT IM NOT QUITING THIS ACCOUNTT OKK
+## hey guys Im sorry. i lost my main account. i cant enter it, cuz my phone is broke. i cant enter it,  my email is gone, im js glad it works or opening in PC rn. Im really sorry. but i got a new account yep, i think the user was @oaiis if its not wrong lol im gonna rework on it!!! and thinkking to make this account as a spam follow. and create a new award account for nominations or rework on ts account w new acc. I hope the best to recover myself or yeah againi TYSM ALOT FOR THE NOMINATIONS!! Im gonna write the new gimmicks, whenever i can be online in pc!!! thank you so much alot for the supports or nominations alot again! :] 
+ 
+ Nominate Someone!! or Yourself !! I will just late add you! I'm mostly tired \ busy ... I'm sorry.. 
 
 <img width="400" src="https://github.com/pt-hall-of-fans/pt-hall-of-fans/blob/c4e52b3bbe1291e1af2b361c2baa3b1eea491d07/Untitled128_20261116233219.png" alt="Welcome" align="center" width="300"/></p>
 
@@ -70,7 +72,7 @@ lm always online Hey!! Nominate Someone!! or Yourself !! I will just late add yo
 
 [@a-regect](https://github.com/A-ReGect) : is Biggest Fan of Travis Rapid (Tmirb)
 
-[](https://github.com/) 
+[@aspenolia](https://github.com/Aspenolia) : is Biggest Fan of  FR1Z7
 
 [](https://github.com/)  
 
@@ -226,7 +228,7 @@ lm always online Hey!! Nominate Someone!! or Yourself !! I will just late add yo
 
 [@illrotinthesnow](https://github.com/illrotinthesnow) : is Biggest Fan of Sprout Seedly (Dandys World)
 
-[](https://github.com/) 
+[@ivanotherel](https://github.com/Ivanotherel) : is Bigest Fan of Astro Novaltine (Dandys World)
 
 [](https://github.com/) 
 
@@ -282,7 +284,7 @@ lm always online Hey!! Nominate Someone!! or Yourself !! I will just late add yo
 
 [@lawrle](https://github.com/LAWRlE) : is Biggest Fan of Lawrie (BrawlStars)
 
-[](https://github.com/) 
+[@loonarx](https://github.com/Loonarx) : is Bigest Fan of Aoba (DMMD)
 
 [](https://github.com/) 
 
@@ -348,7 +350,7 @@ lm always online Hey!! Nominate Someone!! or Yourself !! I will just late add yo
 
 [@naturalharmoniaa](https://github.com/naturalharmoniaa) : is Biggest Fan of N (Pokémon)
 
-[](https://github.com/) 
+[@nightcrawler](https://github.com/nightcrawler) : is Biggest Fan of  Lilwaynxz (Xmen/Marvel)
 
 [](https://github.com/) 
 
@@ -432,7 +434,7 @@ lm always online Hey!! Nominate Someone!! or Yourself !! I will just late add yo
 
 [](https://github.com/)  
 
-[](https://github.com/)  
+[@thelonglongholiday](https://github.com/TheLongLongHoliday) : is Biggest Fan of Lt. Commander Data (Star Trek) 
 
 [@twottimey](https://github.com/twottimey) : is Biggest Fan of Two time 
 
